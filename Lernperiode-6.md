@@ -69,8 +69,8 @@ Sehr Produktiev ohne Fheler
 
 ### Planung 27.11.2026
 
-- [ ] Agenten-Projekt abschliessen: Code aufräumen, testen und auf GitHub mit vollständiger README veröffentlichen
-- [ ] Performance-Optimierung: Profiling-Ergebnisse vom letzten Mal umsetzen und Verbesserung messen
+- [x] Agenten-Projekt abschliessen: Code aufräumen, testen und auf GitHub mit vollständiger README veröffentlichen
+- [x] Performance-Optimierung: Profiling-Ergebnisse vom letzten Mal umsetzen und Verbesserung messen
 - [ ] CI/CD erweitern: automatisches Deployment in eine Staging-Umgebung einrichten
 - [ ] Lernperiode vorbereiten: Fortschritt reviewen und offene Punkte für die letzten Tage priorisieren
 
