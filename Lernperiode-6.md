@@ -78,10 +78,20 @@ Heute habe ich das Agenten-Projekt sauber abgeschlossen und auf GitHub veröffen
 
 ### Planung 04.12.2026
 
-- [ ] GitHub Profil polieren: Pinned Repositories aktualisieren, Profile README überarbeiten und alle Projekte dieser Lernperiode verlinken
-- [ ] Contribution Graph auffüllen: sicherstellen dass alle Projekte committed und gepusht sind
-- [ ] Lernperiode abschliessen: Gesamtreflexion schreiben und Lernperiode-6.md finalisieren
-- [ ] Ausblick auf nächste Lernperiode: Themen und Ziele grob definieren
+- [x] GitHub Profil polieren: Pinned Repositories aktualisieren, Profile README überarbeiten und alle Projekte dieser Lernperiode verlinken
+- [x] Contribution Graph auffüllen: sicherstellen dass alle Projekte committed und gepusht sind
+- [x] Lernperiode abschliessen: Gesamtreflexion schreiben und Lernperiode-6.md finalisieren
+- [x] Ausblick auf nächste Lernperiode: Themen und Ziele grob definieren
+
+Sehr gut
+
+### Planung 11.12.2026
+
+- [ ] GitHub Profil finalisieren: alle Projekte der Lernperiode committed, gepusht und im Profil sichtbar
+- [ ] Lernperiode-6 abschliessen: Gesamtreflexion schreiben und Datei fertigstellen
+- [ ] Nächste Lernperiode grob planen: Themen, Ziele und erste Tagesplanung definieren
+- [ ] Rückblick: was hat diese Lernperiode gebracht und was nehme ich konkret mit
+
 
 ## Lernperiode Reflexion
 
